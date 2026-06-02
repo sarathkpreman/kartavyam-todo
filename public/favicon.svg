@@ -1,0 +1,42 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect x="8" y="8" width="112" height="112" rx="24" fill="#2563EB"/>
+
+  <!-- Checklist -->
+  <rect x="34" y="30" width="60" height="68" rx="10" fill="white"/>
+
+  <!-- Checkmarks -->
+  <path d="M44 48L49 53L58 44"
+        stroke="#2563EB"
+        stroke-width="4"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <path d="M44 66L49 71L58 62"
+        stroke="#2563EB"
+        stroke-width="4"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <path d="M44 84L49 89L58 80"
+        stroke="#2563EB"
+        stroke-width="4"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <!-- Task Lines -->
+  <line x1="65" y1="48" x2="84" y2="48"
+        stroke="#94A3B8"
+        stroke-width="4"
+        stroke-linecap="round"/>
+
+  <line x1="65" y1="66" x2="84" y2="66"
+        stroke="#94A3B8"
+        stroke-width="4"
+        stroke-linecap="round"/>
+
+  <line x1="65" y1="84" x2="84" y2="84"
+        stroke="#94A3B8"
+        stroke-width="4"
+        stroke-linecap="round"/>
+</svg>

@@ -1,8 +1,9 @@
+import { TodoForm } from "./components/TodoForm"
 
 function App() {
   return (
     <div>
-      <h1>React App</h1>
+      <TodoForm />
     </div>
   )
 }
